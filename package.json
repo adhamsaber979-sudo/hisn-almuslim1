@@ -1,0 +1,16 @@
+{
+  "name": "hisn-almuslim",
+  "displayName": "حصن المسلم",
+  "version": "1.0.0",
+  "description": "أذكار المسلم اليومية والقرآن الكريم",
+  "cordova": {
+    "platforms": [
+      "android"
+    ],
+    "plugins": {
+      "cordova-plugin-whitelist": {},
+      "cordova-plugin-splashscreen": {},
+      "cordova-plugin-statusbar": {}
+    }
+  }
+}
